@@ -36,4 +36,5 @@ Practical SQL, ETL and data engineering tutorials: SQL - Data Engineering - BI
 Open to long-term freelance missions on SSIS-to-cloud migration and data pipeline modernization.
 
 LinkedIn: Mohammed Benali
+
 YouTube: @DATA-Engineering-BI
