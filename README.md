@@ -1,40 +1,33 @@
-Hi, I'm Mohammed 👋
-Data Engineer · ETL & SSIS-to-cloud migration · Banking, Insurance, Pensions
+# Mohammed Benali
+**Data Engineer freelance** | SSIS, SQL Server, T-SQL, Power BI | Banque, assurance, retraite
 
-I build, run and modernize data pipelines. For 8+ years, I have helped banking, insurance and pension organizations turn legacy ETL into reliable, automated data flows that business teams can trust.
++8 ans d'expérience en intégration et migration de données.
 
-🔧 What I do
-Migrate legacy ETL to the cloud: SSIS / MSBI workloads to Azure Data Factory, Microsoft Fabric, Databricks or Snowflake
-Build and optimize pipelines: SSIS, Talend, T-SQL, dbt, Python
-Secure data quality: mapping, controls, reconciliation, anomaly fixing
-Keep production running: incident resolution, monitoring, SQL performance tuning
-Deliver reporting: Power BI, SSRS
-📊 Selected work
-24M+ rows of pension benefit data migrated between two public pension organizations
-20+ SSIS packages and 10+ production jobs delivered for a health mutual insurer's new information system
-Regulatory changes implemented in insurance systems (PASRAU, Eckert law)
-dbt proof of concept to modernize an SSIS-based decision-support system
-🧰 Tech stack
-Area	Tools
-ETL / ELT	SSIS, Talend, Azure Data Factory, dbt
-Databases	SQL Server (T-SQL), Oracle, PostgreSQL
-Cloud & DevOps	Azure Synapse, Azure DevOps, Git
-BI & Reporting	Power BI, SSRS
-Scripting	Python, Shell
-Building demos on	Microsoft Fabric, Databricks, Snowflake
-🏅 Certification
-Microsoft Certified: Power BI Data Analyst Associate (PL-300)
-📂 Featured
-SQL-SQL-Server-AdventureWorks2017: T-SQL examples, functions and stored procedures
+## Réalisations
+- Crédit Agricole : +15 packages SSIS, ingestion passée de plusieurs heures à quelques minutes, POC dbt Core
+- Matmut : +20 packages SSIS, +4 millions de lignes migrées
+- Caisse des Dépôts : 24 millions de lignes de prestations retraite migrées
 
-🎥 YouTube
-https://www.youtube.com/@DATA-Engineering-BI
-Practical SQL, ETL and data engineering tutorials: SQL - Data Engineering - BI
+## Scripts
+| Dépôt | Ce qu'il fait |
+|---|---|
+| [ssis-controle-fichier-csv](https://github.com/BENALI31/ssis-controle-fichier-csv) | Script Task C# : 6 contrôles sur un fichier avant le chargement SSIS |
+| [tsql-controle-qualite-donnees](https://github.com/BENALI31/tsql-controle-qualite-donnees) | Procédure T-SQL : détecte et journalise les valeurs non convertibles |
+| [tsql-exemples-adventureworks](https://github.com/BENALI31/tsql-exemples-adventureworks) | MERGE, UPDATE, fonctions et tables temporaires |
+| [python-excel-vers-csv](https://github.com/BENALI31/python-excel-vers-csv) | Application Python : un CSV par feuille Excel |
+| [python-fusion-pdf](https://github.com/BENALI31/python-fusion-pdf) | Script Python : fusionne les PDF d'un dossier |
 
-📫 Let's connect
+## Stack
+- **ETL / ELT :** SSIS, Talend, dbt Core (POC)
+- **Bases :** SQL Server (T-SQL), Oracle, PostgreSQL
+- **BI :** Power BI, SSRS
+- **Outils :** Python, C#, Shell, Git, GitLab CI/CD, Azure DevOps, GitHub Copilot
+- **Formation :** Azure Data Factory, Synapse, Databricks / PySpark
 
-Open to long-term freelance missions on SSIS-to-cloud migration and data pipeline modernization.
+## Certification
+Microsoft Power BI Data Analyst Associate (PL-300), valide jusqu'en juillet 2027
 
-LinkedIn: Mohammed Benali
+## Contact
+Disponible pour une mission freelance à Paris ou Bordeaux
 
-YouTube: @DATA-Engineering-BI
+[LinkedIn](https://www.linkedin.com/in/mohammed-benali-data-engineer) | [YouTube](https://www.youtube.com/@DATA-Engineering-BI)
